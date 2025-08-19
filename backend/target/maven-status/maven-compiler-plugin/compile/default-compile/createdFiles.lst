@@ -1,0 +1,11 @@
+com\zidio\jobportal\repository\JobRepository.class
+com\zidio\jobportal\controller\AuthController.class
+com\zidio\jobportal\models\Job.class
+com\zidio\jobportal\controller\JobController.class
+com\zidio\jobportal\repository\UserRepository.class
+com\zidio\jobportal\controller\ApplicationController.class
+com\zidio\jobportal\service\JobService.class
+com\zidio\jobportal\service\ApplicationService.class
+com\zidio\jobportal\models\Application.class
+com\zidio\jobportal\models\User.class
+com\zidio\jobportal\repository\ApplicationRepository.class

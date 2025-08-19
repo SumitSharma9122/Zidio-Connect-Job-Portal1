@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional custom styles */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+@layer components {
+  .input-style {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400;
+  }
+}
+@layer utilities {
+  .bg-primary {
+    @apply bg-blue-600;
+  }
+  .text-primary {
+    @apply text-blue-600;
+  }
+  .hover\:bg-primary:hover {
+    @apply bg-blue-700;
+  }
+  .hover\:text-primary:hover {
+    @apply text-blue-700;
+  }
+}
+@layer base {
+  body {
+    @apply bg-gray-100 text-gray-900;
+  }
+  h1, h2, h3 {
+    @apply font-bold text-gray-800;
+  }
+  p {
+    @apply text-gray-700;
+  }
+  a {
+    @apply text-blue-600 hover:text-blue-700;
+  }
+}@layer components {
+  .form-input {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400 transition;
+  }
+}@layer components {
+  .form-input {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400;
+  }
+}
+@layer utilities {
+  .bg-primary {
+    @apply bg-blue-600;
+  }
+  .text-primary {
+    @apply text-blue-600;
+  }
+  .hover\:bg-primary:hover {
+    @apply bg-blue-700;
+  }
+  .hover\:text-primary:hover {
+    @apply text-blue-700;
+  }
+}
+@layer base {
+  body {
+    @apply bg-gray-100 text-gray-900;
+  }
+  h1, h2, h3 {
+    @apply font-bold text-gray-800;
+  }
+  p {
+    @apply text-gray-700;
+  }
+  a {
+    @apply text-blue-600 hover:text-blue-700;
+  }
+}
+@layer components {
+  .form-input {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400 transition;
+  }
+}@layer components {
+  .form-input {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400;
+  }
+}
+@layer components {
+  .form-input {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400;
+  }
+}
